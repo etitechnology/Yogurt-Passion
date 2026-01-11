@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yogurt Passion | Premium Frozen Yogurt</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e21d7c",
+                        "secondary": "#98FB98",
+                        "background-light": "#f8f6f7",
+                        "background-dark": "#211119",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .tropical-pattern {
+            background-image: radial-gradient(circle at 2px 2px, #98FB98 1px, transparent 0);
+            background-size: 40px 40px;
+            background-repeat: repeat;
+            opacity: 0.1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#171114] dark:text-white">
+<!-- Sticky Navigation -->
+<nav class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-[#f4f0f2] dark:border-white/10">
+<div class="max-w-[1200px] mx-auto px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">icecream</span>
+<h2 class="text-[#171114] dark:text-white text-xl font-extrabold tracking-tight">Yogurt Passion</h2>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#flavors">Flavors</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#experience">Experience</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#testimonials">Reviews</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#visit">Visit Us</a>
+<button class="bg-primary hover:opacity-90 text-white px-6 py-2 rounded-xl text-sm font-bold transition-all transform hover:scale-105">
+                    Order Now
+                </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="max-w-[1200px] mx-auto px-6 py-12 md:py-20">
+<div class="flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-1/2 flex flex-col gap-8">
+<div class="space-y-4">
+<span class="inline-block bg-secondary/30 text-[#2d5a2d] px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Fountain Valley's Favorite</span>
+<h1 class="text-5xl md:text-7xl font-black leading-[1.1] tracking-tight">
+                        Premium <span class="text-primary">Frozen Yogurt</span> in SoCal
+                    </h1>
+<p class="text-lg text-gray-600 dark:text-gray-300 max-w-lg leading-relaxed">
+                        Experience the vibrant taste of our Modern Tropical yogurt bowls. Crafted with premium probiotics and an unlimited toppings bar that sparks joy.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-xl text-lg font-bold hover:shadow-lg transition-all active:scale-95">
+                        Order Pick-up
+                    </button>
+<button class="bg-white dark:bg-white/5 border-2 border-primary/20 text-primary px-8 py-4 rounded-xl text-lg font-bold hover:bg-primary/5 transition-all">
+                        View Menu
+                    </button>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative">
+<div class="absolute inset-0 bg-secondary/20 rounded-full blur-3xl -z-10 animate-pulse"></div>
+<div class="rounded-xl overflow-hidden shadow-2xl transform rotate-2">
+<div class="h-[500px] w-full bg-cover bg-center" data-alt="vibrant frozen yogurt bowl with fresh berries" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB4KChSAzcoNKW40WjVR7D6ojnaGYrqWTM7SQR5SnaTEbURfZJbIytnq7kQma_w4hxIlf-RSYE5E0hd2WUzCD6OtUf4PyDR1TR7I5tHKsGMMBkxq1PMi6SjDQkIELbaQQa6DxxNm0bRPyhT1ZVD_ETINjirXzTloDOmjZRoivF2lilhbGreNvlNNKrqhjhGkJfSbERkYwGSI5cByKLctABvaghlzeW03Kq4HERdScqzy8R4rJbNjzQIfoP4BRSg4cdCLDqikiYFIQ");'></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Flavors Grid -->
+<section class="bg-white dark:bg-background-dark/50 py-20" id="flavors">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="text-center mb-12">
+<h2 class="text-3xl md:text-4xl font-black mb-4">Our Signature Flavors</h2>
+<p class="text-gray-500 max-w-2xl mx-auto">Rotating seasonal delights made from the highest quality ingredients. Freshly swirled every day.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Flavor 1 -->
+<div class="group flex flex-col gap-4 bg-background-light dark:bg-white/5 p-4 rounded-xl hover:shadow-xl transition-all cursor-pointer">
+<div class="w-full h-64 bg-center bg-cover rounded-lg group-hover:scale-[1.02] transition-transform" data-alt="purple taro frozen yogurt" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDQhwnkIHXvBUXFtF3h9hE0-69fCaAJKlj393oh3iI8SjxUIP0GePyJ4CdxyRo19PrpO4nL7RuiWG39AuIP-79B_hDtIqzbu0M9h7L96csjR49n1v5cQNohudhLbdrX4XSQdqT3Bry8P9I9HY30D48y42b1Tvyyp1ipGYLnsMeBiPZ5teKtj3t8tZ510aeedLCY_HXn7nZFKcvhyfAO97ubXCkdNuY-dEbeuIEzXLIUIXkNw4QEarSi6TsTp4YKo22bA_MNYAmGiw");'></div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Taro</h3>
+<p class="text-primary font-medium">Creamy &amp; Earthy</p>
+</div>
+<span class="material-symbols-outlined text-secondary">star</span>
+</div>
+</div>
+<!-- Flavor 2 -->
+<div class="group flex flex-col gap-4 bg-background-light dark:bg-white/5 p-4 rounded-xl hover:shadow-xl transition-all cursor-pointer">
+<div class="w-full h-64 bg-center bg-cover rounded-lg group-hover:scale-[1.02] transition-transform" data-alt="white lychee frozen yogurt" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCcYF-589SFb30lNYI7F2zALaFyAbk1f3MOwkhkE_B1jT9mfxHy_eHeguO8oOFwfQmjLWuAXTKAgU06tTc7KDgBaS2ShG-061lH9LAhVidS-EnBuCyBX3Dy136c5f2yrQefGcrLtd_Re3j9RPcIbEEJITScYo0wVysE3j1RNIC2STbPsbrDK9_PrSGZpA7oqKHMTU3OdFIcli5c-5uOu-i6l0Zn7vM8TF22ig8ePW1-gKR-7FJX_KncTfxWCrU4FtQbtDBUJa5VYA");'></div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Lychee</h3>
+<p class="text-primary font-medium">Sweet &amp; Floral</p>
+</div>
+<span class="material-symbols-outlined text-secondary">star</span>
+</div>
+</div>
+<!-- Flavor 3 -->
+<div class="group flex flex-col gap-4 bg-background-light dark:bg-white/5 p-4 rounded-xl hover:shadow-xl transition-all cursor-pointer">
+<div class="w-full h-64 bg-center bg-cover rounded-lg group-hover:scale-[1.02] transition-transform" data-alt="green matcha tea frozen yogurt" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_5qOzN575kztIJfLwMAvlmm2YyosyHYhMYvse55CfvKBTCGsAf61cDr8yfLY_eEYnKAb-8LBw3Mcn_y_2yqjkPju29alpmrzn-4TdA3PFTayAzScBhsHCB6n1zHT5DPO5_i2Tl4YcAaGgdYW_6LXerejXyJaD-rInlSLzImTiPkeN2MDI2tV7004_Ppx4mtvd-_BNPALSoDyRkSI9rYOe0m1Q3xaMgXIhAHNtwnonXpE6C0dIUeTHtr-Rsnn9b5jbrSkEuiMJOg");'></div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Matcha</h3>
+<p class="text-primary font-medium">Premium Green Tea</p>
+</div>
+<span class="material-symbols-outlined text-secondary">star</span>
+</div>
+</div>
+<!-- Flavor 4 -->
+<div class="group flex flex-col gap-4 bg-background-light dark:bg-white/5 p-4 rounded-xl hover:shadow-xl transition-all cursor-pointer">
+<div class="w-full h-64 bg-center bg-cover rounded-lg group-hover:scale-[1.02] transition-transform" data-alt="yellow mango frozen yogurt" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAth2XARzhpj4cl-h4MZk5Z6pDPqQJaEvJb_L0qtGON7pIQyg1ZgDQTt5b_NIuBcgZy4avg9OOegwTeIutoOoB_xgchi_D19aOYNouzJdfb27gzKye7ncR5-VnO432-DoYViQfX7CMhSr408KWgei9UqH97JMlKHdFnGLwlUE0vxdUdIMGcAoFY2rVk7i2RzuX4YttGQV7KqvdHDeEkoi1qoN-iDiu3QzYQGORtH5QNEH38-4o_0PLIEoHdzBsQEPPa50lAJlnhgg");'></div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Mango</h3>
+<p class="text-primary font-medium">Tropical Gold</p>
+</div>
+<span class="material-symbols-outlined text-secondary">star</span>
+</div>
+</div>
+<!-- Flavor 5 -->
+<div class="group flex flex-col gap-4 bg-background-light dark:bg-white/5 p-4 rounded-xl hover:shadow-xl transition-all cursor-pointer">
+<div class="w-full h-64 bg-center bg-cover rounded-lg group-hover:scale-[1.02] transition-transform" data-alt="white coconut yogurt with flakes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAh01NyXBJfyOAM5FptLemOQsxEXJHU6epe2ezuLNmJ7F0gLsZ8X1gspAQtVZd9boxsmjUKqQ9L59Ei6CTHuMlXiRmzdehSh3ZxH2dYGcgsV-ascs_6i2WB7j1uGagYL2IuJ4nzEH2mB2fJNOap3kkiDZbsmBEnk24nCvEWvULxlmIj7Btj8oaGvLOXYOS-OfOtTnbSo7ngvEC_XhMLXw2taaI08HFg0m3DF0sPflDtmVf8VIkT7hHeqiwgmxJaHsyeKwgn9KhvgQ");'></div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Coconut</h3>
+<p class="text-primary font-medium">Fresh &amp; Nutty</p>
+</div>
+<span class="material-symbols-outlined text-secondary">star</span>
+</div>
+</div>
+<!-- Flavor 6 -->
+<div class="group flex flex-col gap-4 bg-background-light dark:bg-white/5 p-4 rounded-xl hover:shadow-xl transition-all cursor-pointer">
+<div class="w-full h-64 bg-center bg-cover rounded-lg group-hover:scale-[1.02] transition-transform" data-alt="signature tangy tart yogurt" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDiyyupIxLgRRDHz8W6UEUMSFaQaBQWFQVWLyYMAHifx_yKRFu17qb3-AwaZuEUhjNATNk4025aMVHed2fCUjeXepGzdl4Nlozj1hMZzhxK3RtILuPrvwL7LbrUBsPRT-rsSJ7bd9jxeuOoW1Tkccnvu5VNWU3S2jKeHky2UphSoY_fIXexjlgLRWuceazZW8u9xGhZD2zcCoC0TVhUMQnvqBTi611Msee-dWXP4T_7rkZjSVpf9aa2aZEk7T3abpPWru0irdbG0Q");'></div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold">Original Tart</h3>
+<p class="text-primary font-medium">Signature Tangy</p>
+</div>
+<span class="material-symbols-outlined text-secondary">star</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-20 relative overflow-hidden" id="experience">
+<div class="tropical-pattern absolute inset-0 -z-10"></div>
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="w-full lg:w-1/2 space-y-8">
+<h2 class="text-4xl md:text-5xl font-black">The Experience</h2>
+<p class="text-lg text-gray-600 dark:text-gray-400">Step into a world of flavor freedom. Our self-serve station is designed to let your creativity run wild with over 50 toppings available every day.</p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="bg-secondary/20 p-3 rounded-xl h-fit">
+<span class="material-symbols-outlined text-green-700">draw</span>
+</div>
+<div>
+<h4 class="text-xl font-bold">You are the Artist</h4>
+<p class="text-gray-500">Choose your size, swirl your flavors, and stack the toppings as high as you want.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="bg-primary/10 p-3 rounded-xl h-fit">
+<span class="material-symbols-outlined text-primary">eco</span>
+</div>
+<div>
+<h4 class="text-xl font-bold">Farm Fresh Fruits</h4>
+<p class="text-gray-500">We source our berries and tropical fruits from local California farms daily.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<div class="h-64 bg-cover bg-center rounded-xl shadow-lg" data-alt="fresh fruit topping bar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANqc4gWr7_fZLDg4i4bbhZFW774sg55Cuf1p-Q-e_QzSb4XyOtIe8nuLiogZQ5SCLN2wiUKNyBf1lBUOMH4qS8lANXugbp6ISwuIOPbW6lTHUrkMnfHhuhF5JS2kuQCGMGR7FTPabYIZ7WWUo4jMqna6EtoUeLHi6SbVqnM1M2pzkNTR0heO8bPveAdlYxfDEvHogzgucTzi2bdJK8DFp3DoIJOjvOlrQSr28jDKfAA4LTA99ulUcRWUp84GKzMmGnh0LO_-4Lng");'></div>
+<div class="h-48 bg-cover bg-center rounded-xl shadow-lg" data-alt="vibrant yogurt toppings variety" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrmqTiHk1Uiu8DjKNp878l3X9OsmSdchESVFKAlnYnc58CJpTG1yqO9vkcRQfYcGZrZc5XtQZEQzjXPdMQ4A4e2eREgGWuqTGfCmys_bP1M_Rkj5WXPF0MPZ-wtaGe-3Pm6TNAAA4NLXnU3fGQ6pq4p5pMzf9rBzRHhx5BsIusOb0sx4LQaUX28XIAFHpQq6MpLxtMm4ZnHHOWDFYDo3lLrF3r9s6kN79nJKXe4_MmR3S1pEhQj2ApZvLEC7iPqq6ARvPIekzj9w");'></div>
+</div>
+<div class="space-y-4">
+<div class="h-48 bg-cover bg-center rounded-xl shadow-lg" data-alt="interior of yogurt shop" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3MeCdRWSt5CwaZSHCMBtGPMbQ6cnBysWeqkUSTojyuMx29X85kNAiduk1wZRERMjkY8uN22ZTuoWl6kAsvzVCAfw0X3YmSBihviSDLued2lW2_TLQY1RRJycTYNwEVbZ8jTftP2sW0Q3N044tlDmnaCku5YqHzlrRYE0JmbgNztLOdwyTuLgHvZSk8MFyDwwMBTz67847EtoXdGFnnVfLjF0iCRILp-5hGTnx6wFbI6Ep8vWGV9kt9b1WoqZPFG4hCuuEgiCpqg");'></div>
+<div class="h-64 bg-cover bg-center rounded-xl shadow-lg" data-alt="happy customer with yogurt bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCY1n8IJMSNJ6ETvcflSIezVL9qK5R2BsNU0dD-wT6Y8RBzb8dsvZXbtwytDu9wYVY2ZauDMMmF1dulZy46xX22Vk0dsxusH9sdLdsHYEIvCDW0viMHn4IK7dhx9CDOvAWqnTeaQdDObvIFmnfdWU5zLa6DSJwBpKfn7QT6p_xnwBEEk7MM-JgUfVmYrcTkyFYPg-8ATikSgXde0yVuIxng-4stdR1SW4NBbZneT_e_TPdQXs8L3JeM9CNIhP4sZNsXeadEYcqRhQ");'></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Slider Section -->
+<section class="bg-background-light dark:bg-background-dark py-20" id="testimonials">
+<div class="max-w-[1200px] mx-auto px-6">
+<h2 class="text-3xl font-black text-center mb-12">What Our Community Says</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white dark:bg-white/5 p-8 rounded-xl border border-gray-100 dark:border-white/10 shadow-sm">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+</div>
+<p class="italic text-gray-600 dark:text-gray-400 mb-6">"Best froyo in Fountain Valley! The Taro is actually creamy and doesn't taste artificial. My kids love the topping bar."</p>
+<div class="font-bold text-sm">— Sarah J., Local Local</div>
+</div>
+<div class="bg-white dark:bg-white/5 p-8 rounded-xl border border-gray-100 dark:border-white/10 shadow-sm border-t-4 border-t-primary">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+</div>
+<p class="italic text-gray-600 dark:text-gray-400 mb-6">"Super clean shop and always friendly staff. The seasonal flavors keep me coming back every week."</p>
+<div class="font-bold text-sm">— Mike R., Huntington Beach</div>
+</div>
+<div class="bg-white dark:bg-white/5 p-8 rounded-xl border border-gray-100 dark:border-white/10 shadow-sm">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+<span class="material-symbols-outlined text-[20px]">star</span>
+</div>
+<p class="italic text-gray-600 dark:text-gray-400 mb-6">"Tropical vibes all the way! The fresh mango and coconut flakes combo is unbeatable."</p>
+<div class="font-bold text-sm">— Elena V., Costa Mesa</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visit Us / Footer Section -->
+<footer class="bg-white dark:bg-background-dark border-t border-gray-100 dark:border-white/10 pt-20 pb-10" id="visit">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-20">
+<!-- Location & Hours -->
+<div class="space-y-8">
+<div>
+<h2 class="text-3xl font-black mb-4">Find Us</h2>
+<p class="text-gray-500 mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                            18900 Brookhurst St, Fountain Valley, CA 92708
+                        </p>
+<div class="bg-background-light dark:bg-white/5 rounded-xl p-6">
+<h3 class="text-lg font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">schedule</span>
+                                Store Hours
+                            </h3>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between border-b border-gray-200 dark:border-white/10 pb-2">
+<span>Mon - Thu</span>
+<span class="font-semibold">11:00 AM - 10:00 PM</span>
+</div>
+<div class="flex justify-between border-b border-gray-200 dark:border-white/10 pb-2">
+<span>Fri - Sat</span>
+<span class="font-semibold text-primary">11:00 AM - 11:30 PM</span>
+</div>
+<div class="flex justify-between">
+<span>Sunday</span>
+<span class="font-semibold">12:00 PM - 10:00 PM</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">call</span>
+</a>
+</div>
+</div>
+<!-- Map Widget Mockup -->
+<div class="w-full h-full min-h-[400px] rounded-xl overflow-hidden relative shadow-inner bg-gray-200" data-location="Fountain Valley" style="https://lh3.googleusercontent.com/aida-public/AB6AXuA-J_WUBJkNYWtvBCWFyyMdUuZx_tjgNCzrLis814vjVzsFh1gCLOEPqvG_ovZ5fBsALLGYIqMYCAmwPxssb62l8T7tcPJNBIHQL_7VUrqWid7NA_95xNk7tbmgONqDrKbnSXatKi__vO-mz3xqqnsMiY1LfP-aMtMkljzgUQWVHZUYJmwiCvRtEMwwgew__s5zcxJ5_baTHtVFcBIXdtomRZ_tWDX6_-ZQ5EDlkO_VqAqfk5lNo-fRINURWoqaA6tgUvQVZSE9QA">
+<div class="absolute inset-0 bg-cover bg-center opacity-80" data-alt="map of fountain valley location" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0q01jZFAsV0go9QI1VMVgSsD-38o3iPQEriZ2wtq5bWiu9NMZZ-xpzw4AHwW83vwz8I8OEMKSEtnxj4dYcv5gOKR7ebWZy8S4sQtCtofR0IMkAd2Nz-k-tsaN8zuEB68FAeADNC01P_NtfRog2Wyl4x1VY3imGtekKCZ-BcKperMk7xkLSkLKrSmW2bfIV9SWNNWKPonDKr9tYoGpP4S61cfagGpC24jTzwCQ_lUnaBVdSZqdQOUbFG6Eg17DZQKvGjl_ALXNRg");'></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="relative">
+<span class="material-symbols-outlined text-primary text-5xl animate-bounce">location_on</span>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-4 h-1 bg-black/20 rounded-full blur-sm"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-100 dark:border-white/10 pt-10 text-center text-sm text-gray-500">
+<p>© 2024 Yogurt Passion. Swirling Joy Daily in Fountain Valley, CA.</p>
+</div>
+</div>
+</footer>
+</body></html>
